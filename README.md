@@ -19,8 +19,7 @@
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/AkimAlvarez/Projeto-Final-Introdu-o.git](https://github.com/AkimAlvarez/Projeto-Final-Introdu-o.git)
-    cd primebet-ctf
+    git clone [https://github.com/paulo-azul/Projeto-Final-ENG51.git](https://github.com/paulo-azul/Projeto-Final-ENG51.git)
     ```
 
 2.  **Instale as dependências:**
